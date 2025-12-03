@@ -1,0 +1,100 @@
+{
+  "exercise_history": {
+    "Calf Raise": {
+      "last_weight": 1.0,
+      "last_reps": 1,
+      "history": [
+        {
+          "weight": 1.0,
+          "reps": 11,
+          "date": "2025-12-03T14:41:58.701765"
+        },
+        {
+          "weight": 1.0,
+          "reps": 1,
+          "date": "2025-12-03T14:41:58.701788"
+        },
+        {
+          "weight": 1.0,
+          "reps": 1,
+          "date": "2025-12-03T14:41:58.701792"
+        }
+      ],
+      "favorite": true,
+      "usage_count": 1
+    },
+    "Tricep Extension": {
+      "last_weight": null,
+      "last_reps": null,
+      "history": [],
+      "favorite": false,
+      "usage_count": 0
+    },
+    "Leg Extension": {
+      "last_weight": 3.0,
+      "last_reps": 3,
+      "history": [
+        {
+          "weight": 1.0,
+          "reps": 1,
+          "date": "2025-12-03T14:42:39.296768"
+        },
+        {
+          "weight": 2.0,
+          "reps": 2,
+          "date": "2025-12-03T14:42:39.296784"
+        },
+        {
+          "weight": 3.0,
+          "reps": 3,
+          "date": "2025-12-03T14:42:39.296787"
+        }
+      ],
+      "favorite": false,
+      "usage_count": 1
+    },
+    "Leg Press": {
+      "last_weight": null,
+      "last_reps": null,
+      "history": [],
+      "favorite": false,
+      "usage_count": 0
+    },
+    "Leg Curl": {
+      "last_weight": null,
+      "last_reps": null,
+      "history": [],
+      "favorite": true,
+      "usage_count": 0
+    },
+    "JOGGING": {
+      "last_weight": null,
+      "last_reps": null,
+      "history": [
+        {
+          "type": "cardio",
+          "duration": 20.0,
+          "distance": 20.0,
+          "date": "2025-12-03T14:43:54.012246"
+        },
+        {
+          "type": "cardio",
+          "duration": 1.0,
+          "distance": 1.0,
+          "date": "2025-12-03T14:44:23.065171"
+        },
+        {
+          "type": "cardio",
+          "duration": 3.0,
+          "distance": 5.0,
+          "date": "2025-12-03T14:45:16.756159"
+        }
+      ],
+      "favorite": false,
+      "usage_count": 3,
+      "last_duration": 3.0,
+      "last_distance": 5.0
+    }
+  },
+  "custom_exercises": []
+}
